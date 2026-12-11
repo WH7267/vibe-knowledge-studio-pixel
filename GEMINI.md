@@ -23,8 +23,8 @@
    - **双角猫水印避让**：`K.watermark(fr, null, 0.85 * uiOut, { lang: LANG, topY: 54 })`（左上角 `30px` 标下移至 `y=54` 避开顶部导航条，右下角 `46px` 角标不变）；
    - **中间字卡**：用 `P.card` / `P.titleCard` + **`FusionPixel12`（`font: 'pixel'`）大号清晰像素字体**（正文字卡 `26–34px`、核心词/数字 `40–84px`、片名 `88–136px`）；
    - **底部双语双行字幕**：保留原有清晰衬线体（`K.subs(fr, t, SUBS, 'obsidian', { lang: LANG })`，中文主字 `48px` / 下方英译 `34px`，英文主字 `43px` / 下方中译 `31px`）。
-7. **时长对齐与本地测试 / 云端出片铁律**：
+7. **时长对齐与“给选题直推云端渲染”铁律**：
    - **黄金 8 秒开场 + 活性时长 1 小节收束**：`VK.snapBars(CONTENT_END, 112.9, 1)` 让片尾停留控制在 **3–5 秒**；
    - **中/英双语时长对齐**：正式片需通过 `narration.json` 校准 `en_rate` 与句间 `gap`（如英文放慢至 `-4% ~ -8%`），保证英文版与中文版总时长差控制在合理拍节内（禁止英文比中文快 4 秒以上）；
-   - **本地测试阶段只渲染中文版**：在本机做试看测试时只跑 `--lang zh --browser edge --no-export`（禁止浪费算力顺手渲英文）；
-   - **正式全片唯一默认出片路径（云端 Modal）**：写完 `projects/<topic>/` 后直接 `git add && git commit && git push`，由 `.github/workflows/render.yml` 调度 `engine/modal_render.py` 并发渲染双语成片并发布到 **GitHub Release**；禁止本机默认跑全片渲染。
+   - **给选题后直接上云端（禁止擅自在本机跑渲染/测试）**：写完 `projects/<topic>/` 后，**不跑本机渲染或截帧**，直接执行 `git add projects/<topic> && git commit -m "feat: add <topic>" && git push origin main`，交由 `.github/workflows/render.yml` → `engine/modal_render.py` 在云端自动完成 `tts.py`、`--det` 校验、双语并发渲染、`qa.py` 质检并发布至 **GitHub Release**；
+   - **仅当用户明确要求“本机测试 / 先看试片”时**：才允许在本机只跑中文版（`--lang zh --browser edge --no-export`），绝不顺手渲英文或污染 `F:\完整影片-*`。

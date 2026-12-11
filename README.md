@@ -20,25 +20,19 @@
 
 ---
 
-## 二、快速命令（本机测试仅中文 / 正式出片走 Modal）
+## 二、快速命令（给选题直接推送云端出片）
 
 ```bash
 # 1. 新建 HD-2D 像素项目（默认 style=hd2d）
 python scripts/new_film.py "projects/<中文主题>_<英文简写>" --title "中文片名" --en-title "English Title"
 
-# 2. 生成双语旁白时间轴
+# 2. 写完文案与脚本后直接推送 GitHub，自动在 Modal 云端完成 TTS、校验、双语并发渲染与 QA，并发布到 GitHub Release：
+git add projects/<topic> && git commit -m "feat: add <topic>" && git push origin main
+
+# 3. 仅当明确需要“本机测试”时（只渲中文版，--no-export 不写入 F 盘）：
 python engine/tts.py "projects/<中文主题>_<英文简写>"
-
-# 3. 确定性 & 关键帧检查（Windows 本机推荐 --browser edge）
-python engine/render.py "projects/<中文主题>_<英文简写>" --det --browser edge
-python engine/render.py "projects/<中文主题>_<英文简写>" --lang zh --browser edge --stills 2.2 8.5 16.5
-
-# 4. 本机试片仅渲中文版（--no-export 不写入 F 盘归档）
 python engine/render.py "projects/<中文主题>_<英文简写>" --lang zh --jobs 4 --browser edge
 python engine/render.py "projects/<中文主题>_<英文简写>" --lang zh --events --browser edge
 python engine/audio.py "projects/<中文主题>_<英文简写>" --lang zh --tts "projects/<中文主题>_<英文简写>/audio/voice_zh.wav" --no-export
 python engine/qa.py "projects/<中文主题>_<英文简写>/renders/final_zh.mp4"
-
-# 5. 正式双语全片交付：推送 GitHub 自动调度 Modal 云端并发出片到 GitHub Release
-git add projects/<topic> && git commit -m "feat: add <topic>" && git push origin main
 ```
