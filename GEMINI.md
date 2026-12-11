@@ -26,5 +26,8 @@
 7. **时长对齐与“给选题直推云端渲染”铁律**：
    - **黄金 8 秒开场 + 活性时长 1 小节收束**：`VK.snapBars(CONTENT_END, 112.9, 1)` 让片尾停留控制在 **3–5 秒**；
    - **中/英双语时长对齐**：正式片需通过 `narration.json` 校准 `en_rate` 与句间 `gap`（如英文放慢至 `-4% ~ -8%`），保证英文版与中文版总时长差控制在合理拍节内（禁止英文比中文快 4 秒以上）；
-   - **给选题后直接上云端（禁止擅自在本机跑渲染/测试）**：写完 `projects/<topic>/` 后，**不跑本机渲染或截帧**，直接执行 `git add projects/<topic> && git commit -m "feat: add <topic>" && git push origin main`，交由 `.github/workflows/render.yml` → `engine/modal_render.py` 在云端自动完成 `tts.py`、`--det` 校验、双语并发渲染、`qa.py` 质检并发布至 **GitHub Release**；
+   - **唯一默认出片路径**：写完 `projects/<topic>/` 后，**不跑本机渲染或截帧**，直接执行 `git add projects/<topic> && git commit -m "feat: add <topic>" && git push origin main`，交由 `.github/workflows/render.yml` → `engine/modal_render.py` 在云端自动完成 `tts.py`、`--det` 校验、双语并发渲染、`qa.py` 质检并发布至 **GitHub Release**；
    - **仅当用户明确要求“本机测试 / 先看试片”时**：才允许在本机只跑中文版（`--lang zh --browser edge --no-export`），绝不顺手渲英文或污染 `F:\完整影片-*`。
+8. **视觉精雕四禁令（告别简陋 PPT 感）与大纲 10% 灵动润色权**：
+   - **四禁令**（在 HD-2D 像素规范之上同步追加生效）：① **去框令**：禁用大圆角粗框 PPT 卡片堆砌（数据悬浮可用 `K.nakedMetric`）；② **去装饰英文标签令**：中文画面严禁堆 `PAIN / TARGET / SYSTEM CRASH` 等大写等宽英文（仅右上保留真实斜体文献 `K.citation`）；③ **器物精雕取代火柴人**：坚持 `P.cat` + `P.drawBakedProp` 统一道具管线，金银/印章/分支可配 `K.giltCoin / stampSeal / luminaBranch`；④ **每 2.5 秒微动效 + 锚点延续转场**：单屏静止不超过 2.5 秒，切幕尽量保留视觉锚点过渡。
+   - **大纲与金句 10% 灵动润色权**：用户带来的选题大纲与黄金句（如来自 Gemini App）保持 **90% 主干与核心金句还原**，允许在 **10% 范围内**对字句衔接、口语节拍与前 8 秒开场切入点做灵动润色与再创作，不被原文死板限制创意。
