@@ -35,12 +35,12 @@ description: >
    - **双角猫水印**：`K.watermark(fr, null, 0.85 * uiOut, { lang: LANG, topY: 54 })`；
    - **中间字卡**：使用 `FusionPixel12`（`font: 'pixel'`）大号清晰像素字体（`26–34px` / 数字 `40–84px` / 标题 `88–136px`）；
    - **底部双语双行字幕**：保留衬线体 `K.subs(fr, t, SUBS, 'obsidian', { lang: LANG })`。
-6. **黄金 8 秒钩子 + 双语时长对齐 + 测试/出片流**：
+6. **黄金 8 秒钩子 + 双语时长对齐 + 给选题直推云端渲染**：
    - 开场 `0–3s` 单焦点具体动作 + `<=15` 字零行话大白话，第 4 小节（`~8.5s`）破题落片名卡；
    - `VK.snapBars(CONTENT_END, 112.9, 1)` 单小节收束（片尾 3–5 秒）；
    - **双语时长对齐**：正式片在 `narration.json` 调整 `en_rate` 与句间停顿，避免英文比中文快 4 秒以上；
-   - **本地测试阶段仅渲染中文**：`python engine/render.py <proj> --lang zh --jobs 4 --browser edge`（配合 `--no-export`）；
-   - **正式全片默认只走云端 Modal**：`git push` 自动触发 `.github/workflows/render.yml` → `engine/modal_render.py` → GitHub Release 直链下载 `.mp4`。
+   - **给选题直接上云端（禁止默认本机测试/渲染）**：写完 `projects/<topic>/` 后**不在本机跑渲染或截帧**，直接 `git push origin main` 触发 `.github/workflows/render.yml` → `engine/modal_render.py`（云端自动完成 `tts.py`、`--det`、双语并发渲染、`qa.py`）→ GitHub Release 直链下载 `.mp4`；
+   - **仅当用户明确要求本机测试时**：只渲染中文版（`--lang zh --jobs 4 --browser edge --no-export`）。
 
 ---
 
@@ -50,19 +50,13 @@ description: >
 # 1. 新建 HD-2D 像素短片工程（默认 style=hd2d, mode=narrated）
 python scripts/new_film.py "projects/中文主题_english_slug" --title "中文片名" --en-title "English Title"
 
-# 2. 生成双语 TTS 配音与时间轴（检查 zh/en 总时长是否接近）
+# 2. 写完 facts.md / storyboard.md / narration.json / film.js / publish.md 后直接推送云端 Modal 出片（唯一默认路径）：
+git add projects/中文主题_english_slug && git commit -m "feat: add hd2d film" && git push origin main
+
+# 3. 仅当用户明确要求“本机测试”时（只跑中文，不写 F 盘）：
 python engine/tts.py "projects/中文主题_english_slug"
-
-# 3. 确定性与关键帧检查（本机先查图，确认后再出片）
-python engine/render.py "projects/中文主题_english_slug" --det --browser edge
-python engine/render.py "projects/中文主题_english_slug" --lang zh --browser edge --stills 2.2 8.5 16.5 25.0
-
-# 4. 仅当需要本机 30s 试片测试时（只跑中文，不写 F 盘）：
 python engine/render.py "projects/中文主题_english_slug" --lang zh --jobs 4 --browser edge
 python engine/render.py "projects/中文主题_english_slug" --lang zh --events --browser edge
 python engine/audio.py "projects/中文主题_english_slug" --lang zh --tts "projects/中文主题_english_slug/audio/voice_zh.wav" --no-export
 python engine/qa.py "projects/中文主题_english_slug/renders/final_zh.mp4"
-
-# 5. 正式双语全片交付（推送 GitHub 自动调度 Modal 云端并发出片）
-git add projects/中文主题_english_slug && git commit -m "feat: add hd2d film" && git push origin main
 ```
