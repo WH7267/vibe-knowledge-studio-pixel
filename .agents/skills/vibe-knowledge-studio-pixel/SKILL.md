@@ -1,0 +1,10 @@
+---
+name: vibe-knowledge-studio-pixel
+description: >
+  全流程「猫知大赏 / Vibe Catpedia」HD-2D 像素风科普短片工作流。工程与引擎位于
+  C:\Users\ahhao\.gemini\antigravity\scratch\vibe-knowledge-studio-pixel。
+---
+
+# 猫知大赏 · HD-2D 像素科普工作流
+
+请阅读工作区根 `GEMINI.md`、`SKILL.md` 与 `references/engine-api.md`，遵循默认 `--style hd2d`（480×270 4×世界 + 960×540 2×原创 8 动作猫主角配四方黑框眼镜 + 85/7.5/7.5 色板 + 统一道具锁风着色器 + 顶部章节导航条 + 本机测试仅中文 + 云端 Modal 出片）。

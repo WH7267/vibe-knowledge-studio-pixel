@@ -1,0 +1,55 @@
+{
+  "lang": "en",
+  "total_dur": 22.782,
+  "voice": "en-US-AndrewNeural",
+  "beats": [
+    {
+      "id": "B01",
+      "start": 0.35,
+      "end": 2.654,
+      "dur": 2.304,
+      "zh": "你以为免费的东西，其实最贵。",
+      "en": "What looks free often costs the most."
+    },
+    {
+      "id": "B02",
+      "start": 2.894,
+      "end": 6.542,
+      "dur": 3.648,
+      "zh": "省五块优惠券凑单半小时，你其实亏掉一笔隐形巨款。",
+      "en": "Spending thirty minutes to save five dollars loses a hidden fortune."
+    },
+    {
+      "id": "B03",
+      "start": 6.782,
+      "end": 10.598,
+      "dur": 3.816,
+      "zh": "世上没有免费的午餐，经济学管这叫机会成本。",
+      "en": "Nothing is truly free—economists call this Opportunity Cost."
+    },
+    {
+      "id": "B04",
+      "start": 10.838,
+      "end": 14.942,
+      "dur": 4.104,
+      "zh": "周末排队两小时领零元奶茶，表面花了零元；",
+      "en": "Queuing two hours for a free milk tea costs zero dollars in cash;"
+    },
+    {
+      "id": "B05",
+      "start": 15.182,
+      "end": 18.422,
+      "dur": 3.24,
+      "zh": "但被你放弃的休息或副业，才是真实标价。",
+      "en": "yet the rest or income you gave up is its real price tag."
+    },
+    {
+      "id": "B06",
+      "start": 18.662,
+      "end": 21.542,
+      "dur": 2.88,
+      "zh": "所谓免费，只是用你的人生买单。",
+      "en": "Free just means you paid with your life instead of cash."
+    }
+  ]
+}

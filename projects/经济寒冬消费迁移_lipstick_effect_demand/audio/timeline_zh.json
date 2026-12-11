@@ -1,0 +1,183 @@
+{
+  "lang": "zh",
+  "total_dur": 181.872,
+  "voice": "zh-CN-YunxiNeural",
+  "beats": [
+    {
+      "id": "B01",
+      "start": 0.4,
+      "end": 3.592,
+      "dur": 3.192,
+      "zh": "大环境一冷，钱真的不见了吗？",
+      "en": "When times get cold, does money really vanish?"
+    },
+    {
+      "id": "B02",
+      "start": 3.872,
+      "end": 8.912,
+      "dur": 5.04,
+      "zh": "没有！钱只是从面子搬家到了三个意想不到的角落。",
+      "en": "No—it simply migrates from status into three surprising corners."
+    },
+    {
+      "id": "B03",
+      "start": 9.192,
+      "end": 16.176,
+      "dur": 6.984,
+      "zh": "经济越冷，这三类生意反而越火爆？看懂百年口红效应背后的底层消费规律。",
+      "en": "Why these three businesses boom in a downturn: the hidden rules of shifting demand."
+    },
+    {
+      "id": "B04",
+      "start": 16.456,
+      "end": 23.344,
+      "dur": 6.888,
+      "zh": "许多人陷入全盘萎缩的恐慌误区，以为环境变冷，就意味着所有人同时捂紧钱包。",
+      "en": "Many fall into linear panic, assuming a downturn means everyone stops spending at once."
+    },
+    {
+      "id": "B05",
+      "start": 23.624,
+      "end": 30.92,
+      "dur": 7.296,
+      "zh": "其实消费逻辑只是从扩张享受切换为收缩务实，把每一分钱都花在了确定性上。",
+      "en": "In a downturn, people don't stop spending—they redirect every dollar toward certainty."
+    },
+    {
+      "id": "B06",
+      "start": 31.2,
+      "end": 37.632,
+      "dur": 6.432,
+      "zh": "为什么大件遇冷、小件反而爆火？算一笔确定性价值密度就全明白了。",
+      "en": "Why do big luxuries stall while small treats surge? Just compute Certainty Density."
+    },
+    {
+      "id": "B07",
+      "start": 37.912,
+      "end": 46.792,
+      "dur": 8.88,
+      "zh": "原本涌向奢华水晶喷泉的金色水流被闸门截断，精准分流进省钱蓄水池、情绪慰藉溪与技能灌溉渠。",
+      "en": "Golden spending leaves the crystal vanity fountain and splits into savings, relief, and skill channels."
+    },
+    {
+      "id": "B08",
+      "start": 47.072,
+      "end": 56.144,
+      "dur": 9.072,
+      "zh": "翻开百年经济史：一九三零年代美国大萧条，失业率飙升，廉价影院却每周挤进六千到八千万人。",
+      "en": "Look back at the 1930s Great Depression: joblessness soared, yet sixty to eighty million packed cheap cinemas weekly."
+    },
+    {
+      "id": "B09",
+      "start": 56.424,
+      "end": 64.104,
+      "dur": 7.68,
+      "zh": "桌游大富翁同样卖出天量，在艰难岁月里，人们正用极低成本换取暂时的精神喘息。",
+      "en": "The board game Monopoly broke sales records too—people bought affordable escape from daily stress."
+    },
+    {
+      "id": "B10",
+      "start": 64.384,
+      "end": 72.616,
+      "dur": 8.232,
+      "zh": "日本失去的三十年里，高端百货长期萎缩，而主打极致性价比的优衣库与大创却迎来黄金爆发期。",
+      "en": "During Japan's Lost Decades, luxury retail stalled while discount giants like Uniqlo and Daiso thrived."
+    },
+    {
+      "id": "B11",
+      "start": 72.896,
+      "end": 82.184,
+      "dur": 9.288,
+      "zh": "二零零一年雅诗兰黛口红销量逆势大涨百分之十一，心理学实验也证实衰退信号会推高平价悦己消费。",
+      "en": "In 2001, Estée Lauder lipstick surged eleven percent, and lab experiments confirm downturns boost small beauty."
+    },
+    {
+      "id": "B12",
+      "start": 82.464,
+      "end": 91.8,
+      "dur": 9.336,
+      "zh": "在经济寒冬的风雪里，高耸空心的虚荣霓虹塔渐渐熄灭；省钱、情绪与技能三座暖光灯塔越夜越亮。",
+      "en": "In an economic blizzard, hollow neon towers go dark—while three sturdy lighthouses burn brighter."
+    },
+    {
+      "id": "B13",
+      "start": 92.08,
+      "end": 101.44,
+      "dur": 9.36,
+      "zh": "第一类，性价比刚需与降本增效：个人端买临期食品、奥莱、二手闲鱼与家电汽车维修，花小钱办大事。",
+      "en": "Track one, value essentials: consumers flock to discount food, outlets, resale platforms, and repair services."
+    },
+    {
+      "id": "B14",
+      "start": 101.72,
+      "end": 110.96,
+      "dur": 9.24,
+      "zh": "企业端则是帮公司压缩开支的软件工具与专业外包。不管顺风逆风，能帮人省真金白银就永远刚需。",
+      "en": "For businesses, cost-cutting SaaS and outsourcing win—helping teams save real cash is always essential."
+    },
+    {
+      "id": "B15",
+      "start": 111.24,
+      "end": 120.432,
+      "dur": 9.192,
+      "zh": "第二类，低成本情绪慰藉：大件安全阀被锁死，人们拧开平价美妆、爽感短剧与捏捏乐当场解压。",
+      "en": "Track two, pocket emotional relief: with big luxuries locked, affordable beauty, short dramas, and squishies release stress."
+    },
+    {
+      "id": "B16",
+      "start": 120.712,
+      "end": 127.168,
+      "dur": 6.456,
+      "zh": "所谓口红效应，本质上是买不起昂贵的未来，于是用几块钱买当下的喘息。",
+      "en": "The Lipstick Effect happens when people can't afford an expensive future, so they buy pocket-sized relief today."
+    },
+    {
+      "id": "B17",
+      "start": 127.448,
+      "end": 136.904,
+      "dur": 9.456,
+      "zh": "第三类，职场反脆弱能力提升：机会成本降低，编程设计等实用培训与飞书、Notion等效率工具逆势增长。",
+      "en": "Track three, antifragile upskilling: lower opportunity costs fuel coding, design training, and tools like Notion."
+    },
+    {
+      "id": "B18",
+      "start": 137.184,
+      "end": 145.536,
+      "dur": 8.352,
+      "zh": "记住这句话：顺风局里大家为梦想和面子买单，逆风局里所有人只为省钱、解忧、变强买单。",
+      "en": "In a boom, people pay for status and dreams; in a downturn, they only pay to save money, soothe anxiety, and level up."
+    },
+    {
+      "id": "B19",
+      "start": 145.816,
+      "end": 154.216,
+      "dur": 8.4,
+      "zh": "真正反脆弱的生存法则，是拆掉甲板上华而不实的面子装饰，重铸成核心技能护盾与高效船桨。",
+      "en": "Antifragile survival means stripping flashy deck ornaments and forging them into skill shields and efficiency oars."
+    },
+    {
+      "id": "B20",
+      "start": 154.496,
+      "end": 161.912,
+      "dur": 7.416,
+      "zh": "作为消费者，主动把开支聚焦于刚需与高性价比，把钱重仓在可迁移的抗风险技能上。",
+      "en": "As a consumer, focus spending on high-value essentials and invest in transferable anti-risk skills."
+    },
+    {
+      "id": "B21",
+      "start": 162.192,
+      "end": 170.256,
+      "dur": 8.064,
+      "zh": "作为做事者与创业者，商业切入点牢牢锚定九个字：帮用户降成本、提效率、稳情绪。",
+      "en": "As a builder, anchor every offering in three pillars: cutting costs, boosting efficiency, and stabilizing emotions."
+    },
+    {
+      "id": "B22",
+      "start": 170.536,
+      "end": 180.592,
+      "dur": 10.056,
+      "zh": "商业机会从不藏在宏观数据里，而藏在普通人最紧迫的痛点里。看懂这三条水渠，任何周期你都能立于不败。",
+      "en": "Opportunity never hides in macro charts—it hides inside urgent everyday pain points. Master these rules to stay antifragile."
+    }
+  ]
+}

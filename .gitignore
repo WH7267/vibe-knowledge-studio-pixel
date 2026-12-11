@@ -1,0 +1,16 @@
+# Rendered videos & intermediate review assets (reproducible from film.js + audio specs)
+**/renders/
+**/review/
+**/audio/score.wav
+**/audio/events.json
+**/*.raw.wav
+
+# BGM preview clips
+assets/music/*_preview.mp3
+
+# Python & OS caches
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+Thumbs.db
